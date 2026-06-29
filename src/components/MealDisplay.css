@@ -1,0 +1,129 @@
+.meal-section {
+  margin-bottom: 40px;
+}
+
+.meal-title {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #333;
+  text-align: center;
+  font-weight: 700;
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.meal-day-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 5px solid #667eea;
+}
+
+.meal-day-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+}
+
+.meal-day-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+.meal-day-title {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.meal-date {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.meal-day-content {
+  padding: 16px;
+  min-height: 100px;
+}
+
+.meal-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.meal-item {
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  border-left: 3px solid #667eea;
+}
+
+.menu-text {
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.meal-info {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 4px 0;
+}
+
+.info-label {
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+.no-menu {
+  text-align: center;
+  color: #999;
+  padding: 20px 0;
+  font-size: 0.95rem;
+}
+
+.no-meal {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.no-meal p {
+  color: #999;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .meals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .meal-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .meal-day-header {
+    padding: 12px;
+  }
+
+  .meal-day-title {
+    font-size: 1.1rem;
+  }
+
+  .meal-day-content {
+    padding: 12px;
+  }
+}

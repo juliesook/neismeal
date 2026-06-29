@@ -34,7 +34,14 @@ export default function MealDisplay({ meals }) {
                   <div className="meal-items">
                     {mealList.map((meal, idx) => (
                       <div key={idx} className="meal-item">
-                        <p className="menu-text">{meal.menu}</p>
+                        <p className="menu-text">
+                          {meal.menu.split(/<br\s*\/?>/gi).map((line, i, arr) => (
+                            <span key={i}>
+                              {line}
+                              {i < arr.length - 1 && <br />}
+                            </span>
+                          ))}
+                        </p>
                         {meal.calorieInfo && (
                           <p className="meal-info">
                             <span className="info-label">칼로리:</span>
